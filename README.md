@@ -49,6 +49,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | [Wholesale2B](https://www.wholesale2b.com/) | Dropshipping platform with extensive supplier network and automation. [Details](Wholesale2B.md) | Free / Starts at $37.99/mo | Browse directory only | $2M+ |
 | [DropCommerce](https://www.dropcommerce.com/) | Curated product catalog with automated dropshipping tools. [Details](DropCommerce.md) | Starts at $19/mo | None (14-day trial) | $1M+ |
 | [Yakkyofy](https://www.yakkyofy.com/) | Dropshipping automation tool with global suppliers and order fulfillment. [Details](Yakkyofy.md) | Free (pay per product) | Unlimited | $1M+ |
+| [CNSourceKit](https://cnsourcekit.com) | Free no-login toolkit for 1688/China sourcing: landed cost and DDP margin calculator, 12-country shipping comparator, FX spread audit, and batch spreadsheet link converter. | Free | Unlimited (no account) | Indie |
 
 ## 💻 Open-Source GitHub Projects
 
